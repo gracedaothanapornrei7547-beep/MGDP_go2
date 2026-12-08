@@ -1,0 +1,31 @@
+from .mgdp_terrains import (
+    MGDP_STAGE1_TERRAIN_CFG,
+    MGDP_STAGE2_TERRAIN_CFG,
+    MGDP_STAGE2_GEN_TERRAIN_CFG,
+    MGDP_STAGE2_BASE_GEN_TERRAIN_CFG,
+    MGDP_STAGE2_STONE_ONLY_TERRAIN_CFG,
+    MGDP_STAGE2_BLIND_ONLY_TERRAIN_CFG,
+    MGDP_STAGE2_GATE_CALIB_TERRAIN_CFG,
+    RoboconStones2RowsTerrainCfg,
+    RandomSteppingStonesTerrainCfg,
+    NarrowBeamTerrainCfg,
+    ContinuousGapsTerrainCfg,
+    HurdleWallTerrainCfg,
+    PlatformDropoffTerrainCfg,
+)
+
+__all__ = [
+    "MGDP_STAGE1_TERRAIN_CFG",
+    "MGDP_STAGE2_TERRAIN_CFG",
+    "MGDP_STAGE2_GEN_TERRAIN_CFG",
+    "MGDP_STAGE2_BASE_GEN_TERRAIN_CFG",
+    "MGDP_STAGE2_STONE_ONLY_TERRAIN_CFG",
+    "MGDP_STAGE2_BLIND_ONLY_TERRAIN_CFG",
+    "MGDP_STAGE2_GATE_CALIB_TERRAIN_CFG",
+    "RoboconStones2RowsTerrainCfg",
+    "RandomSteppingStonesTerrainCfg",
+    "NarrowBeamTerrainCfg",
+    "ContinuousGapsTerrainCfg",
+    "HurdleWallTerrainCfg",
+    "PlatformDropoffTerrainCfg",
+]

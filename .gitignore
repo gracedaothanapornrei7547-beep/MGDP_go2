@@ -1,0 +1,19 @@
+# Python / build / IDE artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.vscode/
+.idea/
+.DS_Store
+
+# Training logs: exclude historical runs & archives, keep locked Stage 1 & Stage 2 baselines
+logs/*
+!logs/go2_mgdp_stage1/
+logs/go2_mgdp_stage1/*
+!logs/go2_mgdp_stage1/stage1_locked_baseline/
+!logs/go2_mgdp_stage2/
+logs/go2_mgdp_stage2/*
+!logs/go2_mgdp_stage2/stage2_locked_baseline/
